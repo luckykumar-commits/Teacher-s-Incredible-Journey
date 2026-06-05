@@ -1,0 +1,6 @@
+{
+  "name": "Swapnopuron Welfare Society",
+  "description": "One Dream. One Teacher. Thousands of Futures Changed. Bringing quality English-medium education to the remote islands of the Sundarbans.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
